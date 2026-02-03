@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_topic_language">
+    <sys_cs_topic_language action="DELETE">
+        <cs_topic_id display_value="_PRVW__19c256f8b3c9443794509d3554357bbf">e3a0473d8336321084ade7d0deaad3d4</cs_topic_id>
+        <language_code>en</language_code>
+        <nlu_entities>[{"variable_name":"needit_list","nlu_entity":"","nlu_entity_label":""},{"variable_name":"search_again","nlu_entity":"","nlu_entity_label":""},{"variable_name":"new_when_needed_date","nlu_entity":"","nlu_entity_label":""}]</nlu_entities>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider>
+        <sys_class_name>sys_cs_topic_language</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-02 10:25:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>37a00b358376321084ade7d0deaad3ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1862243_needit_v">3a040a318332321084ade7d0deaad3a0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">3a040a318332321084ade7d0deaad3a0</sys_scope>
+        <sys_update_name>sys_cs_topic_language_37a00b358376321084ade7d0deaad3ef</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-02 10:25:01</sys_updated_on>
+    </sys_cs_topic_language>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt Virtual Agent Conversations">3a040a318332321084ade7d0deaad3a0</application>
+        <file_path/>
+        <instance_id>07cd9a6f1b8ec21419254089bd4bcbe1</instance_id>
+        <instance_name>dev270043</instance_name>
+        <name>sys_cs_topic_language_37a00b358376321084ade7d0deaad3ef</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_topic_language"><sys_cs_topic_language action="INSERT_OR_UPDATE"><cs_topic_id display_value="_PRVW__19c256f8b3c9443794509d3554357bbf">e3a0473d8336321084ade7d0deaad3d4</cs_topic_id><language_code>en</language_code><nlu_entities>[{"variable_name":"needit_list","nlu_entity":"","nlu_entity_label":""},{"variable_name":"search_again","nlu_entity":"","nlu_entity_label":""},{"variable_name":"new_when_needed_date","nlu_entity":"","nlu_entity_label":""}]</nlu_entities><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider><sys_class_name>sys_cs_topic_language</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-02 10:25:01</sys_created_on><sys_domain>global</sys_domain><sys_id>37a00b358376321084ade7d0deaad3ef</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1862243_needit_v">3a040a318332321084ade7d0deaad3a0</sys_package><sys_policy/><sys_scope display_value="NeedIt Virtual Agent Conversations">3a040a318332321084ade7d0deaad3a0</sys_scope><sys_update_name>sys_cs_topic_language_37a00b358376321084ade7d0deaad3ef</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-02 10:25:01</sys_updated_on></sys_cs_topic_language></record_update>]]></payload>
+        <payload_hash>1682416516</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>fe040a318332321084ade7d0deaad3a4</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-02 10:25:01</sys_created_on>
+        <sys_id>fba00b358376321084ade7d0deaad3f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c1de263ab0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-02 10:25:01</sys_updated_on>
+        <type>CS Topic Language</type>
+        <update_guid>bfa00b352c76321030396613787df1f0</update_guid>
+        <update_guid_history>bfa00b352c76321030396613787df1f0:1682416516</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-02 23:26:03</sys_created_on>
+        <sys_db_object display_value="" name="sys_cs_topic_language">sys_cs_topic_language</sys_db_object>
+        <sys_id>3a1e918163d24c0690292ae7cfb6c024</sys_id>
+        <sys_metadata>37a00b358376321084ade7d0deaad3ef</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1862243_needit_v">3a040a318332321084ade7d0deaad3a0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">3a040a318332321084ade7d0deaad3a0</sys_scope>
+        <sys_scope_delete display_value="">45f55704c1ef429fb0ac85e1d0daab01</sys_scope_delete>
+        <sys_update_name>sys_cs_topic_language_37a00b358376321084ade7d0deaad3ef</sys_update_name>
+        <sys_update_version display_value="sys_cs_topic_language_37a00b358376321084ade7d0deaad3ef">fba00b358376321084ade7d0deaad3f1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-02 23:26:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
